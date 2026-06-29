@@ -1,7 +1,7 @@
 # Font
 font-family = "JetBrainsMono Nerd Font"
 font-style = Regular
-font-size = 11
+font-size = 12
 
 # Theme
 theme = Catppuccin Mocha
@@ -9,18 +9,25 @@ theme = Catppuccin Mocha
 # Window
 window-padding-x = 14
 window-padding-y = 14
-# confirm-close-surface=false
-# resize-overlay = never
+confirm-close-surface = false
+resize-overlay = never
+
+# Tab bar
 gtk-toolbar-style = flat
 
-# Cursor styling
+# macOS
+macos-titlebar-style = tabs
+
+# Cursor
 cursor-style = "block"
 cursor-style-blink = false
 
-# Cursor styling + SSH session terminfo
-# (all shell integration options must be passed together)
-shell-integration-features = no-cursor,ssh-env
+# Shell integration
+shell-integration = detect
+shell-integration-features = no-cursor, ssh-env, ssh-terminfo
 
-
-# Slowdown mouse scrolling
-mouse-scroll-multiplier = 0.95
+# QoL
+mouse-hide-while-typing = true
+copy-on-select = clipboard
+scrollback-limit = 10000000
+gtk-single-instance = detect

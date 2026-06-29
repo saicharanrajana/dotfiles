@@ -7,6 +7,7 @@ if command -v eza &> /dev/null; then
 fi
 
 alias ff="fzf --preview 'bat --style=numbers --color=always {}'"
+alias grep='grep --color=auto'
 
 if command -v zoxide &> /dev/null; then
   alias cd="zd"
@@ -33,7 +34,7 @@ alias ....='cd ../../..'
 # Tools
 alias c='opencode'
 alias d='docker'
-alias r='rails'
+alias tm='tmux new-session -A -s main'
 n() { if [ "$#" -eq 0 ]; then nvim .; else nvim "$@"; fi; }
 
 # Git
